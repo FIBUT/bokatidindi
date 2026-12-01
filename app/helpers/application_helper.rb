@@ -60,6 +60,10 @@ module ApplicationHelper
         {
           "where": { "selector_matches": '.book-cover a' },
           "eagerness": 'moderate'
+        },
+        {
+          "where": { "selector_matches": '#category-tag-list a' },
+          "eagerness": 'moderate'
         }
       ]
     }

@@ -29,7 +29,10 @@
     <% end %>
   </div>
   <% if @available_tags %>
-  <nav class="col pb-2 justify-content-md-end">
+  <nav
+    id="category-tag-list"
+    class="col pb-2 justify-content-md-end"
+  >
     <ul class="nav nav-pills justify-content-md-end">
       <% if @home_path %>
         <li class="nav-item">
